@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Binaris 1001</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="gameArea">
+        <div id="gameBoard">
+            <table id="board" border="1">
+                <tr>
+                    <td>
+                        <button class="cell" id="00" onclick="FillBinary(0, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="01" onclick="FillBinary(0, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="02" onclick="FillBinary(0, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="03" onclick="FillBinary(0, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="04" onclick="FillBinary(0, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="05" onclick="FillBinary(0, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="06" onclick="FillBinary(0, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="07" onclick="FillBinary(0, 7)" disabled></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button class="cell" id="10" onclick="FillBinary(1, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="11" onclick="FillBinary(1, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="12" onclick="FillBinary(1, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="13" onclick="FillBinary(1, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="14" onclick="FillBinary(1, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="15" onclick="FillBinary(1, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="16" onclick="FillBinary(1, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="17" onclick="FillBinary(1, 7)" disabled></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button class="cell" id="20" onclick="FillBinary(2, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="21" onclick="FillBinary(2, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="22" onclick="FillBinary(2, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="23" onclick="FillBinary(2, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="24" onclick="FillBinary(2, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="25" onclick="FillBinary(2, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="26" onclick="FillBinary(2, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="27" onclick="FillBinary(2, 7)" disabled></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button class="cell" id="30" onclick="FillBinary(3, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="31" onclick="FillBinary(3, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="32" onclick="FillBinary(3, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="33" onclick="FillBinary(3, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="34" onclick="FillBinary(3, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="35" onclick="FillBinary(3, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="36" onclick="FillBinary(3, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="37" onclick="FillBinary(3, 7)" disabled></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button class="cell" id="40" onclick="FillBinary(4, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="41" onclick="FillBinary(4, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="42" onclick="FillBinary(4, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="43" onclick="FillBinary(4, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="44" onclick="FillBinary(4, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="45" onclick="FillBinary(4, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="46" onclick="FillBinary(4, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="47" onclick="FillBinary(4, 7)" disabled></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button class="cell" id="50" onclick="FillBinary(5, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="51" onclick="FillBinary(5, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="52" onclick="FillBinary(5, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="53" onclick="FillBinary(5, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="54" onclick="FillBinary(5, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="55" onclick="FillBinary(5, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="56" onclick="FillBinary(5, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="57" onclick="FillBinary(5, 7)" disabled></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button class="cell" id="60" onclick="FillBinary(6, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="61" onclick="FillBinary(6, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="62" onclick="FillBinary(6, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="63" onclick="FillBinary(6, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="64" onclick="FillBinary(6, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="65" onclick="FillBinary(6, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="66" onclick="FillBinary(6, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="67" onclick="FillBinary(6, 7)" disabled></button>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <button class="cell" id="70" onclick="FillBinary(7, 0)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="71" onclick="FillBinary(7, 1)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="72" onclick="FillBinary(7, 2)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="73" onclick="FillBinary(7, 3)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="74" onclick="FillBinary(7, 4)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="75" onclick="FillBinary(7, 5)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="76" onclick="FillBinary(7, 6)" disabled></button>
+                    </td>
+                    <td>
+                        <button class="cell" id="77" onclick="FillBinary(7, 7)" disabled></button>
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <div id="game-settings">
+            <button id="startBtn" onclick="Start()">Start</button>
+            <button id="restartBtn" onclick="Restart()">Restart</button>
+            <button id="randomBtn" onclick="Random()">Random</button>
+            <button id="solveBtn" onclick="Solve()">Solve</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
