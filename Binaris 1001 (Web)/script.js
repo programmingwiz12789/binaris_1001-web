@@ -323,17 +323,21 @@ function FillBinary(row, col) {
             board[row][col] = -1;
         }
         else {
-            let invalidRowsIdx = InvalidRows(n, board, row, col, board[row][col]);
-            let invalidColsIdx = InvalidCols(n, board, row, col, board[row][col]);
             document.getElementById(row + "" + col).innerText = board[row][col];
-            for (let i = 0; i < invalidRowsIdx.length; i++) {
-                for (let j = 0; j < n; j++) {
-                    document.getElementById(invalidRowsIdx[i] + "" + j).style.backgroundColor = "red";
+        }
+        for (let i = 0; i < n; i++) {
+            for (let j = 0; j < n; j++) {
+                let invalidRowsIdx = InvalidRows(n, board, i, j, board[i][j]);
+                let invalidColsIdx = InvalidCols(n, board, i, j, board[i][j]);
+                for (let k = 0; k < invalidRowsIdx.length; k++) {
+                    for (let c = 0; c < n; c++) {
+                        document.getElementById(invalidRowsIdx[k] + "" + c).style.backgroundColor = "red";
+                    }
                 }
-            }
-            for (let j = 0; j < invalidColsIdx.length; j++) {
-                for (let i = 0; i < n; i++) {
-                    document.getElementById(i + "" + invalidColsIdx[j]).style.backgroundColor = "red";
+                for (let k = 0; k < invalidColsIdx.length; k++) {
+                    for (let r = 0; r < n; r++) {
+                        document.getElementById(r + "" + invalidColsIdx[k]).style.backgroundColor = "red";
+                    }
                 }
             }
         }
